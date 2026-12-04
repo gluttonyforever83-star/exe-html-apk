@@ -13,6 +13,7 @@ jobs:
       - run: npm install
       - run: npx electron-builder --win portable --publish never
         env:
+          DEBUG: electron-builder
           CSC_IDENTITY_AUTO_DISCOVERY: "false"
       - uses: softprops/action-gh-release@v2
         with:

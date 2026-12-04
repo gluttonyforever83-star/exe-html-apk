@@ -16,14 +16,15 @@
     },
     "files": [
       "main.js",
-      "app/**/*",
-      "build/icon.png"
+      "app/**/*"
     ],
+    "asar": true,
     "win": {
       "target": [
         "portable"
       ],
-      "artifactName": "html-apk.${ext}"
+      "artifactName": "html-apk.${ext}",
+      "signAndEditExecutable": false
     }
   }
 }
