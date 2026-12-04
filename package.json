@@ -1,0 +1,29 @@
+{
+  "name": "html-apk",
+  "version": "1.0.0",
+  "description": "HTML → APK",
+  "author": "HTML → APK",
+  "main": "main.js",
+  "devDependencies": {
+    "electron": "31.3.0",
+    "electron-builder": "24.13.3"
+  },
+  "build": {
+    "appId": "com.webapp.ahtmlapk",
+    "productName": "HTML → APK",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "main.js",
+      "app/**/*",
+      "build/icon.png"
+    ],
+    "win": {
+      "target": [
+        "portable"
+      ],
+      "artifactName": "html-apk.${ext}"
+    }
+  }
+}
